@@ -1,4 +1,16 @@
 body {
-    background-color: rgb(54, 53, 131);
-    color: white;
+    background-color: #fefefe;
+    color: rgb(5, 3, 14);
+}
+
+header {
+       background-color: #61d3ba;
+}
+
+h2 {
+    color: #1460AA;
+}
+
+section {
+    background-color: #a7a1e0;
 }
